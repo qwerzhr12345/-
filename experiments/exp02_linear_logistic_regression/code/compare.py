@@ -12,7 +12,6 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-
 REG = [("l2_reg_base", "baseline lr=0.01, batch=32"),
        ("l2_reg_lr", "lr=0.1, batch=32"),
        ("l2_reg_batch", "lr=0.01, batch=128")]

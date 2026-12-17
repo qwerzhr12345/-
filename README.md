@@ -39,7 +39,7 @@
 ## 报告与复核材料
 
 | 实验 | 报告 | 可核对的结果 |
-|---|---|---|
+| --- | --- | --- |
 | 01 | [PDF](experiments/exp01_pytorch_gradient_descent/report.pdf) · [Word](experiments/exp01_pytorch_gradient_descent/report.docx) | [学习率对比](experiments/exp01_pytorch_gradient_descent/results/compare_lr.png) |
 | 02 | [PDF](experiments/exp02_linear_logistic_regression/report.pdf) · [Word](experiments/exp02_linear_logistic_regression/report.docx) | [基线系数与原始尺度测试误差](experiments/exp02_linear_logistic_regression/results/l2_reg_base/coefficients.json) |
 | 03 | [PDF](experiments/exp03_mlp_cnn_classification/report.pdf) · [Word](experiments/exp03_mlp_cnn_classification/report.docx) | [MNIST 错例](experiments/exp03_mlp_cnn_classification/results/mnist_examples.png) · [CIFAR-10 错例](experiments/exp03_mlp_cnn_classification/results/cifar_examples.png) |
