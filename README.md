@@ -5,9 +5,19 @@
 - 姓名：朱泓睿　学号：0242122933　班级：24电信（产教）
 - 专业：电子信息科学与技术（产教融合培养）
 
-本仓库收录四个实验的**实验报告**（PDF 及 Word 源文件）、**补全后的完整代码**和**正式运行的图表与数据**。
+本仓库收录四个实验的**实验报告**（PDF 及 Word 源文件）、**补全后的完整代码**和**正式运行的图表与数据**；同时附有期末项目 **声径 SoundPath** 的演示与源码。
 
 > 仓库地址：<https://github.com/qwerzhr12345/->
+
+## 期末项目 · 声径 SoundPath
+
+面向视障人士的端侧 AI 出行辅助 Web 应用：真实 YOLOv8n / YOLOv8s ONNX 模型在浏览器内推理，完成 13 类目标检测、单目测距、IoU 跟踪、三区风险分级、中文语音提醒，并把完整网站界面只读镜像到电脑。
+
+- [项目说明、技术架构、指标与截图](final-project/README.md)
+- [45 秒演示视频](final-project/demo.mp4)
+- [可运行源码（含模型与 ORT）](final-project/soundpath/)
+- [展示素材包（ZIP 下载）](final-project/SoundPath_展示素材包.zip)
+- [可直接用于展示网页的项目简介](final-project/01_项目简介与亮点.md)
 
 ## 目录结构
 
@@ -15,6 +25,7 @@
 .
 ├── README.md
 ├── requirements.txt
+├── final-project/                         期末项目：声径 SoundPath
 └── experiments/
     ├── exp01_pytorch_gradient_descent/        实验一 PyTorch 基础与梯度下降比较
     │   ├── report.pdf / report.docx

@@ -1,0 +1,5 @@
+# 允许 pnpm 执行 esbuild 与 protobufjs 的安装脚本（构建/类型生成所需）。
+# npm 用户不受此文件影响。
+allowBuilds:
+  esbuild: true
+  protobufjs: true

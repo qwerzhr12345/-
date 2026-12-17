@@ -1,0 +1,41 @@
+{
+  "name": "soundpath-nav",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "声径 SoundPath — 面向视障人士的实时障碍物检测、测距与语音播报 Web 应用",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "dev": "node scripts/setup-assets.mjs --quiet && vite",
+    "build": "node scripts/setup-assets.mjs --quiet && tsc -b && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "typecheck": "tsc -b",
+    "download:model": "node scripts/download-model.mjs",
+    "setup:assets": "node scripts/setup-assets.mjs",
+    "postinstall": "node scripts/setup-assets.mjs --quiet"
+  },
+  "dependencies": {
+    "onnxruntime-web": "1.22.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-basic-ssl": "2.1.0",
+    "@vitejs/plugin-react": "5.1.4",
+    "autoprefixer": "10.4.21",
+    "postcss": "8.5.6",
+    "tailwindcss": "3.4.19",
+    "typescript": "5.9.3",
+    "vite": "7.3.8"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "protobufjs"
+    ]
+  }
+}
