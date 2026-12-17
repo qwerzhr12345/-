@@ -4,7 +4,7 @@
 """
 import torch
 from torch import nn
-from lab_utils import arguments, start, standardize, tensor_loader, fit
+from lab_utils import arguments, start, standardize, tensor_loader, fit, write_json
 
 
 class RegressionModel(nn.Module):
@@ -76,6 +76,17 @@ def main():
     optimizer = torch.optim.SGD(model.parameters(), lr=args.lr)
     metrics = fit(model, train, val, test, criterion, optimizer, args, out, device,
                   task=args.task, step=train_step)
+    if args.task == "regression" and not args.smoke:
+        # fit 已恢复验证损失最低的模型。用标准化时的训练集统计量还原系数。
+        with torch.no_grad():
+            weight = model.linear.weight[0].cpu() / x[a].std(0).clamp_min(1e-6)
+            bias = model.linear.bias.cpu().item() - (weight @ x[a].mean(0)).item()
+            raw_mse = ((x[c] @ weight + bias - y[c]) ** 2).mean().item()
+            if abs(raw_mse - metrics["test_loss"]) > 1e-5:
+                raise ValueError("还原后的测试 MSE 与标准化模型不一致")
+            write_json(out / "coefficients.json", dict(
+                best_epoch=metrics["best_epoch"], weight=weight.tolist(), bias=bias,
+                test_mse_original_scale=raw_mse))
     print(metrics)
 
 
