@@ -1,0 +1,17 @@
+# Python / 缓存
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# 数据集与模型权重（按课程提交规范不纳入仓库）
+data/
+*.pt
+*.pth
+torchinductor_*/
+
+# 虚拟环境与临时输出
+.venv/
+venv/
+results_run/
+outputs/
+*.log

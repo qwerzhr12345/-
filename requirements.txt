@@ -1,0 +1,7 @@
+# 深度学习实验（2026 秋）依赖
+# 本机实际环境：Python 3.12.6 / PyTorch 2.15.0+cpu / torchvision 0.29.2
+torch==2.15.0
+torchvision==0.29.2
+numpy>=2.5
+matplotlib>=3.11
+scikit-learn>=1.9
